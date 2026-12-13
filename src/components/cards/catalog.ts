@@ -57,7 +57,7 @@ export const brands = [
     accent: '#8FB4FF',
     name: 'VoterVault',
     flagship: false,
-    tagline: 'Verified voter data for campaigns. Build a county voter list, see live counts, and download it instantly.',
+    tagline: 'Voter data for campaigns. Build a county voter list, see live counts, and download it instantly.',
     liveUrl: storefrontHref('votervault', 'home'),
     detailsUrl: '/work/votervault',
   },
