@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { storefrontHref } from '@/lib/storefrontLinks'
+import CurrentYear from './CurrentYear'
 
 const networkLinks = [
   { href: storefrontHref('leadloom', 'footer'), label: 'LeadLoom' },
@@ -18,7 +19,7 @@ const siteLinks = [
 ]
 
 export function Footer() {
-  const currentYear = new Date().getFullYear()
+
 
   return (
     <footer className="border-t border-dark-border bg-dark-bg">
@@ -64,7 +65,7 @@ export function Footer() {
         </div>
 
         <div className="mt-f55 pt-f34 border-t border-dark-border text-center">
-          <p className="text-dark-muted text-phi-0">&copy; {currentYear} thewoob. All rights reserved.</p>
+          <p className="text-dark-muted text-phi-0">&copy; <CurrentYear /> thewoob. All rights reserved.</p>
         </div>
       </div>
     </footer>
